@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Queueing Theory</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./assets/css/index.css" />
+  </head>
+  <body>
+    <div class="container p-3 bg-secondary-subtle">
+      <h1 class="text-center shadow rounded bg-dark text-white m-4 p-5 mt-0">
+        Queueing Theory Visualization (Exact Style)
+      </h1>
+
+      <div class="row m-4">
+        <div class="col-md-5">
+          <label class="form-label text-secondary fw-bold ms-0 ms-sm-1"
+            >Customer Arrival Time (1/&lambda;)</label
+          >
+          <input
+            id="arrivals"
+            class="form-control"
+            required
+            placeholder="Pleas enter the arrival time "
+          />
+        </div>
+        <div class="col-md-5">
+          <label class="form-label text-secondary fw-bold ms-0 ms-sm-1"
+            >Service Time (1/&mu;)</label
+          >
+          <input
+            id="service"
+            class="form-control"
+            required
+            placeholder="Pleas enter the service time "
+          />
+        </div>
+        <div class="col-md-5 mt-3">
+          <label class="form-label text-secondary fw-bold ms-0 ms-sm-1"
+            >Number of customer at any Time = n(t)</label
+          >
+          <input
+            id="time"
+            class="form-control"
+            required
+            placeholder="Pleas enter any time "
+          />
+        </div>
+        <div class="col-md-5 mt-3">
+          <label class="form-label text-secondary fw-bold ms-0 ms-sm-1"
+            >The Waiting time W<sub>q</sub>(n) for customer (n)
+          </label>
+          <input
+            id="number"
+            class="form-control"
+            required
+            placeholder="Pleas enter any customer number "
+          />
+        </div>
+        <div class="col-md-2 d-flex align-items-end mt-3">
+          <button class="btn btn-primary w-100" id="btn">Draw</button>
+        </div>
+      </div>
+      <section class="container m-3 p-4">
+        <div class="row bg-dark-subtle shadow rounded" id="conte"></div>
+      </section>
+      <div id="diagram" class="m-4 p-5 overflow-x-hidden"></div>
+    </div>
+
+    <script src="./assets/js/code.js"></script>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
